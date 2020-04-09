@@ -1,4 +1,4 @@
-# Expense Tracker
+# Daily Expense Tracker
 
 This web portal would help people of every age, be it, college students, people earning money in any field since the web portal would be modifiable and can be altered according to the specific person’s personal budget. They can easily manage it and keep a check on their expenses on a daily, weekly or monthly basis as well.
 
@@ -31,8 +31,6 @@ Expense tracker will have multiple features which are given below:
 * Reports page where users can check their report of expenses daily, monthly or yearly.
 * Profile page where users can manage their profile which has multiple fields like email, username, password, change password, etc.
 * We are also planning to integrate currency convertor where users can check the latest exchange rates
-
-
 
 # References
 * https://www.w3schools.com/
