@@ -1,1 +1,0 @@
-## [https://github.com/dhairyachandra/expense-tracker/wiki/Increment 1](Increment 1)
