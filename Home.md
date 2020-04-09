@@ -32,7 +32,7 @@ Expense tracker will have multiple features which are given below:
 * Profile page where users can manage their profile which has multiple fields like email, username, password, change password, etc.
 * We are also planning to integrate currency convertor where users can check the latest exchange rates
 
-## [https://github.com/dhairyachandra/expense-tracker/wiki/Increment 1](Increment 1)
+
 
 # References
 * https://www.w3schools.com/
